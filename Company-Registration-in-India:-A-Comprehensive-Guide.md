@@ -23,7 +23,7 @@ A Private Limited Company (Pvt Ltd) is one of the most preferred business struct
 * **Credibility**: Being registered enhances the company's credibility among customers, suppliers, and financial institutions.
 
 ## Eligibility Criteria for Private Limited Company Registration
-To register a Private Limited Company in India, the following criteria must be met:
+To register a [private limited company](https://juststart.co.in/blog/how-to-apply-for-private-limited-company-online-in-india/) in India, the following criteria must be met:
 
 * **Directors**: A minimum of two and a maximum of fifteen directors are required. At least one director must be an Indian resident.
 * **Shareholders**: The company must have at least two and can have up to 200 shareholders.
